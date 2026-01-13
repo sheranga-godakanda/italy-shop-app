@@ -1,2 +1,23 @@
 /* For information on how to create your own theme, please refer to:
 http://ionicframework.com/docs/theming/ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* === FORCE TRUE CENTERING FOR LOGIN PAGE === */
+.login-content::part(scroll) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .profile-condensed-header ion-toolbar {
+    --padding-top: 0px;
+    --padding-bottom: 4px;
+  }
+  
+  .profile-condensed-header ion-title {
+    margin-top: -2px; /* 👈 reduces space above title */
+  }
+  
